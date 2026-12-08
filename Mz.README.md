@@ -20,3 +20,7 @@ https://zikrapp1.ai.studio/
 لعبة mz trapped👇
 
 https://mz-trapped-1.ai.studio/
+
+لعبةmz sky flap👇
+
+https://mz-sky-flap.ai.studio/
