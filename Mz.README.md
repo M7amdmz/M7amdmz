@@ -16,3 +16,6 @@ Here are some ideas to get you started:
 -->
 تطبيق اذكار الصباح والقرآن👇
 https://zikrapp1.ai.studio/
+
+لعبة mz trapped
+https://mz-trapped-1.ai.studio/
