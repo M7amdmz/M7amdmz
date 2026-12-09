@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 تطبيق اذكار الصباح والقرآن👇
-https://zikrapp1.ai.studio/
+https://sakinah-6460.ai.studio
 
 لعبة mz trapped👇
 
